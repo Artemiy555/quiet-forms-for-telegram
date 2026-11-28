@@ -1,0 +1,443 @@
+# Translation of Quiet Forms for Telegram.
+# This file is distributed under the same license as the plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: Quiet Forms for Telegram 1.0.0\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: quiet-forms-for-telegram\n"
+
+msgid "Quiet Forms for Telegram"
+msgstr "Quiet Forms for Telegram"
+
+msgid "https://github.com/Artemiy555/quiet-forms-for-telegram"
+msgstr "https://github.com/Artemiy555/quiet-forms-for-telegram"
+
+msgid "A contact form, a floating \"Message us\" button and a review form. Requests arrive in Telegram; reviews wait for your approval. Spam protection without captcha or third-party services."
+msgstr "Форма заявки, плаваюча кнопка «Напишіть нам» і форма відгуків. Заявки надходять у Telegram, відгуки чекають на ваше схвалення. Захист від спаму без капчі та сторонніх сервісів."
+
+msgid "Quiet Forms contributors"
+msgstr "Автори Quiet Forms"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Settings saved."
+msgstr "Налаштування збережено."
+
+msgid "Every recipient got the test message. Check Telegram."
+msgstr "Тестове повідомлення отримали всі одержувачі. Перевірте Telegram."
+
+msgid "The test did not reach everyone. Whoever did not get it should open the bot and press \"Start\"."
+msgstr "Тест дійшов не до всіх. Хто його не отримав, має відкрити бота й натиснути «Start»."
+
+msgid "Could not send. Check the bot key, the recipients, and that each of them pressed \"Start\" in the bot."
+msgstr "Не вдалося надіслати. Перевірте ключ бота, одержувачів і чи натиснув кожен із них «Start» у боті."
+
+msgid "Found who wrote to the bot. Tick the people below and press \"Save settings\"."
+msgstr "Знайдено, хто писав боту. Позначте потрібних людей нижче й натисніть «Зберегти налаштування»."
+
+msgid "The bot does not see anyone yet. Each recipient should open the bot in Telegram and press \"Start\" (Telegram remembers it for 24 hours). Then try again."
+msgstr "Бот поки нікого не бачить. Кожен одержувач має відкрити бота в Telegram і натиснути «Start» (Telegram пам’ятає це 24 години). Потім спробуйте ще раз."
+
+msgid "Save the bot key first."
+msgstr "Спочатку збережіть ключ бота."
+
+msgid "Shortcodes"
+msgstr "Шорткоди"
+
+msgid "contact form"
+msgstr "форма заявки"
+
+msgid "review form"
+msgstr "форма відгуку"
+
+msgid "approved reviews"
+msgstr "схвалені відгуки"
+
+msgid "Connect Telegram"
+msgstr "Підключення Telegram"
+
+msgid "In Telegram, open @BotFather, send /newbot and choose a name. BotFather sends you a key like 123456:ABC…"
+msgstr "У Telegram відкрийте @BotFather, надішліть /newbot і придумайте назву. BotFather надішле ключ вигляду 123456:ABC…"
+
+msgid "Paste the key below and save."
+msgstr "Вставте ключ нижче й збережіть."
+
+msgid "Everyone who should receive requests opens the bot in Telegram and presses \"Start\"."
+msgstr "Кожен, хто має отримувати заявки, відкриває бота в Telegram і натискає «Start»."
+
+msgid "Press \"Find who wrote to the bot\", tick the people, save, then press \"Send a test\"."
+msgstr "Натисніть «Знайти, хто писав боту», позначте людей, збережіть, потім натисніть «Надіслати тест»."
+
+msgid "The bot writes only to the ticked recipients. It does not answer or show anything to other people who find it."
+msgstr "Бот пише лише позначеним одержувачам. Іншим людям, які знайдуть бота, він нічого не відповідає й не показує."
+
+msgid "Bot key"
+msgstr "Ключ бота"
+
+msgid "Leave empty to keep the saved key."
+msgstr "Залиште порожнім, щоб не змінювати збережений ключ."
+
+msgid "Recipients"
+msgstr "Одержувачі"
+
+msgid "Who wrote to the bot"
+msgstr "Хто писав боту"
+
+msgid "Ticked people receive requests. Untick to remove someone."
+msgstr "Позначені люди отримують заявки. Зніміть позначку, щоб прибрати людину."
+
+msgid "Chat IDs, comma separated"
+msgstr "Chat ID через кому"
+
+msgid "Up to 10 recipients. A Telegram group works too: add the bot to it and press \"Find\" within a day; a group ID starts with a minus. Afterwards send /setjoingroups → Disable to @BotFather, so nobody can add the bot to other groups."
+msgstr "До 10 одержувачів. Група Telegram теж підходить: додайте до неї бота й протягом доби натисніть «Знайти»; ID групи починається з мінуса. Потім надішліть @BotFather /setjoingroups → Disable, щоб бота не можна було додати в чужі групи."
+
+msgid "Fallback e-mail"
+msgstr "Запасний e-mail"
+
+msgid "Requests go here when Telegram is unreachable. Empty: the site admin e-mail."
+msgstr "Сюди надійде заявка, якщо Telegram недоступний. Порожньо — адреса адміністратора сайту."
+
+msgid "Contact form"
+msgstr "Форма заявки"
+
+msgid "Name, phone and message are always there. You can add one more optional field."
+msgstr "Ім’я, телефон і повідомлення є завжди. Можна додати ще одне необов’язкове поле."
+
+msgid "Extra field"
+msgstr "Додаткове поле"
+
+msgid "For example \"Company\" or \"Order number\". Empty: no extra field."
+msgstr "Наприклад, «Компанія» або «Номер замовлення». Порожньо — без додаткового поля."
+
+msgid "Extra field hint"
+msgstr "Підказка до додаткового поля"
+
+msgid "Small grey text next to the label, for example \"if you have one\". Empty: \"optional\"."
+msgstr "Дрібний сірий текст біля назви, наприклад «якщо є». Порожньо — «необов’язково»."
+
+msgid "Phone placeholder"
+msgstr "Підказка в полі телефону"
+
+msgid "For example +380 or +1. Empty: none."
+msgstr "Наприклад, +380 або +1. Порожньо — без підказки."
+
+msgid "Note under the button"
+msgstr "Примітка біля кнопки"
+
+msgid "Empty: the default text about calling back."
+msgstr "Порожньо — стандартний текст про те, що ми передзвонимо."
+
+msgid "Floating \"Message us\" button"
+msgstr "Плаваюча кнопка «Напишіть нам»"
+
+msgid "Button"
+msgstr "Кнопка"
+
+msgid "Show a button with a short form on every page"
+msgstr "Показувати кнопку з короткою формою на всіх сторінках"
+
+msgid "Title"
+msgstr "Заголовок"
+
+msgid "Empty: \"Message us\"."
+msgstr "Порожньо — «Напишіть нам»."
+
+msgid "Text above the form"
+msgstr "Текст над формою"
+
+msgid "Your phone number"
+msgstr "Ваш номер телефону"
+
+msgid "Shown under the form as \"Or: call\". Empty: no links."
+msgstr "Показується під формою як «Або: подзвонити». Порожньо — без посилань."
+
+msgid "Messengers on this number"
+msgstr "Месенджери на цьому номері"
+
+msgid "Review form"
+msgstr "Форма відгуку"
+
+msgid "For example \"City\" or \"Company\". Empty: no extra field."
+msgstr "Наприклад, «Місто» або «Компанія». Порожньо — без додаткового поля."
+
+msgid "Drop-down label"
+msgstr "Назва списку"
+
+msgid "For example \"Service\" or \"Product\"."
+msgstr "Наприклад, «Послуга» або «Товар»."
+
+msgid "Drop-down choices"
+msgstr "Варіанти списку"
+
+msgid "One per line. Empty: no drop-down."
+msgstr "Кожен з нового рядка. Порожньо — без списку."
+
+msgid "Spam and look"
+msgstr "Спам і вигляд"
+
+msgid "Alphabet"
+msgstr "Алфавіт"
+
+msgid "Any language"
+msgstr "Будь-яка мова"
+
+msgid "The site is in Cyrillic: treat long texts in Latin letters only as spam"
+msgstr "Сайт кирилицею: довгі тексти лише латиницею вважати спамом"
+
+msgid "Links of any kind are always refused: the visitor is asked to remove them."
+msgstr "Будь-які посилання не приймаються ніколи: відвідувача просять їх прибрати."
+
+msgid "Button colour"
+msgstr "Колір кнопки"
+
+msgid "Button text colour"
+msgstr "Колір тексту кнопки"
+
+msgid "Save settings"
+msgstr "Зберегти налаштування"
+
+msgid "Find who wrote to the bot"
+msgstr "Знайти, хто писав боту"
+
+msgid "Send a test"
+msgstr "Надіслати тест"
+
+msgid "All requests"
+msgstr "Усі заявки"
+
+msgid "All reviews"
+msgstr "Усі відгуки"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "На жаль, у вас немає прав для цієї дії."
+
+msgid "No name"
+msgstr "Без імені"
+
+msgid "group"
+msgstr "група"
+
+msgid "Recipient"
+msgstr "Одержувач"
+
+msgid "Test: requests from %s will arrive here."
+msgstr "Тест: заявки з сайту %s надходитимуть сюди."
+
+msgid "Sending…"
+msgstr "Надсилаємо…"
+
+msgid "Could not send. Please try again a bit later."
+msgstr "Не вдалося надіслати. Спробуйте ще раз трохи згодом."
+
+msgid "Please fill in this field."
+msgstr "Заповніть це поле."
+
+msgid "When you send a request through the contact form, we receive your name, phone number and message. They are stored on this site and sent to us in Telegram, only to contact you. When you send a review, we store your name and text; the review appears on the site only after we approve it."
+msgstr "Коли ви надсилаєте заявку через форму, ми отримуємо ваше ім’я, номер телефону й повідомлення. Вони зберігаються на цьому сайті й надходять нам у Telegram лише для того, щоб зв’язатися з вами. Коли ви надсилаєте відгук, ми зберігаємо ваше ім’я й текст; відгук з’являється на сайті лише після нашого схвалення."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Забагато спроб. Спробуйте пізніше."
+
+msgid "The message is too long."
+msgstr "Повідомлення задовге."
+
+msgid "The page is out of date. Please reload it and send again."
+msgstr "Сторінка застаріла. Оновіть її та надішліть ще раз."
+
+msgid "Just a second…"
+msgstr "Зачекайте секунду…"
+
+msgid "The form is overloaded right now. Please contact us another way."
+msgstr "Форма зараз перевантажена. Будь ласка, зв’яжіться з нами іншим способом."
+
+msgid "Thank you! Your request has been sent, we will contact you soon."
+msgstr "Дякуємо! Заявку надіслано, ми зв’яжемося з вами найближчим часом."
+
+msgid "Requests"
+msgstr "Заявки"
+
+msgid "Request"
+msgstr "Заявка"
+
+msgid "Search requests"
+msgstr "Шукати заявки"
+
+msgid "No requests yet."
+msgstr "Заявок поки немає."
+
+msgid "Delivered"
+msgstr "Доставлено"
+
+msgid "not delivered"
+msgstr "не доставлено"
+
+msgid "You have already sent several requests. We will contact you soon."
+msgstr "Ви вже надіслали кілька заявок. Ми зв’яжемося з вами найближчим часом."
+
+msgid "Please enter your name."
+msgstr "Вкажіть, будь ласка, ваше ім’я."
+
+msgid "Please check the phone number."
+msgstr "Перевірте, будь ласка, номер телефону."
+
+msgid "Please do not include links in the message."
+msgstr "Будь ласка, без посилань у повідомленні."
+
+msgid "Name"
+msgstr "Ім’я"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Details"
+msgstr "Подробиці"
+
+msgid "Message"
+msgstr "Повідомлення"
+
+msgid "Page"
+msgstr "Сторінка"
+
+msgid "floating button"
+msgstr "плаваюча кнопка"
+
+msgid "New request from the site"
+msgstr "Нова заявка з сайту"
+
+msgid "Request from the site: %s"
+msgstr "Заявка з сайту: %s"
+
+msgid "optional"
+msgstr "необов’язково"
+
+msgid "Question or comment"
+msgstr "Питання або коментар"
+
+msgid "Send request"
+msgstr "Надіслати заявку"
+
+msgid "We will call you back or reply in a messenger. Your number is used only to contact you."
+msgstr "Передзвонимо або напишемо в месенджер. Номер використовуємо лише для зв’язку з вами."
+
+msgid "Please turn on JavaScript to send the form."
+msgstr "Щоб надіслати форму, увімкніть JavaScript."
+
+msgid "call"
+msgstr "подзвонити"
+
+msgid "Or:"
+msgstr "Або:"
+
+msgid "Message us"
+msgstr "Напишіть нам"
+
+msgid "Leave your name and phone number, and we will call you back."
+msgstr "Залиште ім’я й телефон — ми передзвонимо."
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Question"
+msgstr "Питання"
+
+msgid "Send"
+msgstr "Надіслати"
+
+msgid "Thank you for your review! It will appear on the site after moderation."
+msgstr "Дякуємо за відгук! Він з’явиться на сайті після перевірки."
+
+msgid "Reviews"
+msgstr "Відгуки"
+
+msgid "Review"
+msgstr "Відгук"
+
+msgid "Add review"
+msgstr "Додати відгук"
+
+msgid "New review"
+msgstr "Новий відгук"
+
+msgid "Search reviews"
+msgstr "Шукати відгуки"
+
+msgid "No reviews yet."
+msgstr "Відгуків поки немає."
+
+msgid "Trash is empty."
+msgstr "Кошик порожній."
+
+msgid "Author name"
+msgstr "Ім’я автора"
+
+msgid "How to publish"
+msgstr "Як опублікувати"
+
+msgid "A review from the form arrives as \"Pending\" and is not shown on the site."
+msgstr "Відгук із форми надходить зі статусом «На затвердженні» й на сайті не показується."
+
+msgid "Check the text (you may fix typos), then press \"Publish\"."
+msgstr "Перевірте текст (одруківки можна виправити), потім натисніть «Опублікувати»."
+
+msgid "Spam: \"Move to Trash\"."
+msgstr "Спам — «Перемістити в кошик»."
+
+msgid "Choice"
+msgstr "Вибір"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "On the site"
+msgstr "На сайті"
+
+msgid "published"
+msgstr "опубліковано"
+
+msgid "waiting for moderation"
+msgstr "чекає на перевірку"
+
+msgid "You have already sent a review. Thank you!"
+msgstr "Ви вже надіслали відгук. Дякуємо!"
+
+msgid "Please write at least a few sentences."
+msgstr "Напишіть, будь ласка, хоча б кілька речень."
+
+msgid "Please agree to the publication of your review."
+msgstr "Позначте згоду на публікацію відгуку."
+
+msgid "Please do not include links in the review."
+msgstr "Будь ласка, без посилань у відгуку."
+
+msgid "Could not save the review. Please try again later."
+msgstr "Не вдалося зберегти відгук. Спробуйте пізніше."
+
+msgid "New review on the site, waiting for moderation"
+msgstr "Новий відгук на сайті — чекає на перевірку"
+
+msgid "Publish or delete:"
+msgstr "Опублікувати або видалити:"
+
+msgid "Your name"
+msgstr "Ваше ім’я"
+
+msgid "Your review"
+msgstr "Ваш відгук"
+
+msgid "I agree that my review will appear on the site with my name"
+msgstr "Погоджуюся, що відгук із моїм ім’ям з’явиться на сайті"
+
+msgid "Send review"
+msgstr "Надіслати відгук"
+
+msgid "The review will appear on the site after moderation."
+msgstr "Відгук з’явиться на сайті після перевірки."
+
+msgid "The form on the site is being flooded with requests. It is paused for an hour; visitors are asked to contact you another way."
+msgstr "Форму на сайті засипають заявками. Прийом призупинено на годину, відвідувачів просять зв’язатися іншим способом."

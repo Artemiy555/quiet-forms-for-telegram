@@ -1,0 +1,443 @@
+# Translation of Quiet Forms for Telegram.
+# This file is distributed under the same license as the plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: Quiet Forms for Telegram 1.0.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: quiet-forms-for-telegram\n"
+
+msgid "Quiet Forms for Telegram"
+msgstr "Quiet Forms for Telegram"
+
+msgid "https://github.com/Artemiy555/quiet-forms-for-telegram"
+msgstr "https://github.com/Artemiy555/quiet-forms-for-telegram"
+
+msgid "A contact form, a floating \"Message us\" button and a review form. Requests arrive in Telegram; reviews wait for your approval. Spam protection without captcha or third-party services."
+msgstr "Форма заявки, плавающая кнопка «Напишите нам» и форма отзывов. Заявки приходят в Telegram, отзывы ждут вашего одобрения. Защита от спама без капчи и сторонних сервисов."
+
+msgid "Quiet Forms contributors"
+msgstr "Авторы Quiet Forms"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+msgid "Every recipient got the test message. Check Telegram."
+msgstr "Тестовое сообщение получили все получатели. Проверьте Telegram."
+
+msgid "The test did not reach everyone. Whoever did not get it should open the bot and press \"Start\"."
+msgstr "Тест дошёл не до всех. Кто его не получил, должен открыть бота и нажать «Start»."
+
+msgid "Could not send. Check the bot key, the recipients, and that each of them pressed \"Start\" in the bot."
+msgstr "Не удалось отправить. Проверьте ключ бота, получателей и нажал ли каждый из них «Start» в боте."
+
+msgid "Found who wrote to the bot. Tick the people below and press \"Save settings\"."
+msgstr "Нашёл, кто писал боту. Отметьте нужных людей ниже и нажмите «Сохранить настройки»."
+
+msgid "The bot does not see anyone yet. Each recipient should open the bot in Telegram and press \"Start\" (Telegram remembers it for 24 hours). Then try again."
+msgstr "Бот пока никого не видит. Каждый получатель должен открыть бота в Telegram и нажать «Start» (Telegram помнит это 24 часа). Затем попробуйте ещё раз."
+
+msgid "Save the bot key first."
+msgstr "Сначала сохраните ключ бота."
+
+msgid "Shortcodes"
+msgstr "Шорткоды"
+
+msgid "contact form"
+msgstr "форма заявки"
+
+msgid "review form"
+msgstr "форма отзыва"
+
+msgid "approved reviews"
+msgstr "одобренные отзывы"
+
+msgid "Connect Telegram"
+msgstr "Подключение Telegram"
+
+msgid "In Telegram, open @BotFather, send /newbot and choose a name. BotFather sends you a key like 123456:ABC…"
+msgstr "В Telegram откройте @BotFather, отправьте /newbot и придумайте название. BotFather пришлёт ключ вида 123456:ABC…"
+
+msgid "Paste the key below and save."
+msgstr "Вставьте ключ ниже и сохраните."
+
+msgid "Everyone who should receive requests opens the bot in Telegram and presses \"Start\"."
+msgstr "Каждый, кто должен получать заявки, открывает бота в Telegram и нажимает «Start»."
+
+msgid "Press \"Find who wrote to the bot\", tick the people, save, then press \"Send a test\"."
+msgstr "Нажмите «Найти, кто писал боту», отметьте людей, сохраните, затем нажмите «Отправить тест»."
+
+msgid "The bot writes only to the ticked recipients. It does not answer or show anything to other people who find it."
+msgstr "Бот пишет только отмеченным получателям. Другим людям, которые найдут бота, он ничего не отвечает и не показывает."
+
+msgid "Bot key"
+msgstr "Ключ бота"
+
+msgid "Leave empty to keep the saved key."
+msgstr "Оставьте пустым, чтобы не менять сохранённый ключ."
+
+msgid "Recipients"
+msgstr "Получатели"
+
+msgid "Who wrote to the bot"
+msgstr "Кто писал боту"
+
+msgid "Ticked people receive requests. Untick to remove someone."
+msgstr "Отмеченные люди получают заявки. Снимите отметку, чтобы убрать человека."
+
+msgid "Chat IDs, comma separated"
+msgstr "Chat ID через запятую"
+
+msgid "Up to 10 recipients. A Telegram group works too: add the bot to it and press \"Find\" within a day; a group ID starts with a minus. Afterwards send /setjoingroups → Disable to @BotFather, so nobody can add the bot to other groups."
+msgstr "До 10 получателей. Группа Telegram тоже подходит: добавьте в неё бота и в течение суток нажмите «Найти»; ID группы начинается с минуса. Затем отправьте @BotFather /setjoingroups → Disable, чтобы бота нельзя было добавить в чужие группы."
+
+msgid "Fallback e-mail"
+msgstr "Запасной e-mail"
+
+msgid "Requests go here when Telegram is unreachable. Empty: the site admin e-mail."
+msgstr "Сюда придёт заявка, если Telegram недоступен. Пусто — адрес администратора сайта."
+
+msgid "Contact form"
+msgstr "Форма заявки"
+
+msgid "Name, phone and message are always there. You can add one more optional field."
+msgstr "Имя, телефон и сообщение есть всегда. Можно добавить ещё одно необязательное поле."
+
+msgid "Extra field"
+msgstr "Дополнительное поле"
+
+msgid "For example \"Company\" or \"Order number\". Empty: no extra field."
+msgstr "Например, «Компания» или «Номер заказа». Пусто — без дополнительного поля."
+
+msgid "Extra field hint"
+msgstr "Подсказка к дополнительному полю"
+
+msgid "Small grey text next to the label, for example \"if you have one\". Empty: \"optional\"."
+msgstr "Мелкий серый текст рядом с названием, например «если есть». Пусто — «необязательно»."
+
+msgid "Phone placeholder"
+msgstr "Подсказка в поле телефона"
+
+msgid "For example +380 or +1. Empty: none."
+msgstr "Например, +380 или +1. Пусто — без подсказки."
+
+msgid "Note under the button"
+msgstr "Примечание у кнопки"
+
+msgid "Empty: the default text about calling back."
+msgstr "Пусто — стандартный текст о том, что мы перезвоним."
+
+msgid "Floating \"Message us\" button"
+msgstr "Плавающая кнопка «Напишите нам»"
+
+msgid "Button"
+msgstr "Кнопка"
+
+msgid "Show a button with a short form on every page"
+msgstr "Показывать кнопку с короткой формой на всех страницах"
+
+msgid "Title"
+msgstr "Заголовок"
+
+msgid "Empty: \"Message us\"."
+msgstr "Пусто — «Напишите нам»."
+
+msgid "Text above the form"
+msgstr "Текст над формой"
+
+msgid "Your phone number"
+msgstr "Ваш номер телефона"
+
+msgid "Shown under the form as \"Or: call\". Empty: no links."
+msgstr "Показывается под формой как «Или: позвонить». Пусто — без ссылок."
+
+msgid "Messengers on this number"
+msgstr "Мессенджеры на этом номере"
+
+msgid "Review form"
+msgstr "Форма отзыва"
+
+msgid "For example \"City\" or \"Company\". Empty: no extra field."
+msgstr "Например, «Город» или «Компания». Пусто — без дополнительного поля."
+
+msgid "Drop-down label"
+msgstr "Название списка"
+
+msgid "For example \"Service\" or \"Product\"."
+msgstr "Например, «Услуга» или «Товар»."
+
+msgid "Drop-down choices"
+msgstr "Варианты списка"
+
+msgid "One per line. Empty: no drop-down."
+msgstr "Каждый с новой строки. Пусто — без списка."
+
+msgid "Spam and look"
+msgstr "Спам и внешний вид"
+
+msgid "Alphabet"
+msgstr "Алфавит"
+
+msgid "Any language"
+msgstr "Любой язык"
+
+msgid "The site is in Cyrillic: treat long texts in Latin letters only as spam"
+msgstr "Сайт на кириллице: длинные тексты только латиницей считать спамом"
+
+msgid "Links of any kind are always refused: the visitor is asked to remove them."
+msgstr "Любые ссылки не принимаются никогда: посетителя просят их убрать."
+
+msgid "Button colour"
+msgstr "Цвет кнопки"
+
+msgid "Button text colour"
+msgstr "Цвет текста кнопки"
+
+msgid "Save settings"
+msgstr "Сохранить настройки"
+
+msgid "Find who wrote to the bot"
+msgstr "Найти, кто писал боту"
+
+msgid "Send a test"
+msgstr "Отправить тест"
+
+msgid "All requests"
+msgstr "Все заявки"
+
+msgid "All reviews"
+msgstr "Все отзывы"
+
+msgid "Sorry, you are not allowed to do that."
+msgstr "К сожалению, у вас нет прав для этого действия."
+
+msgid "No name"
+msgstr "Без имени"
+
+msgid "group"
+msgstr "группа"
+
+msgid "Recipient"
+msgstr "Получатель"
+
+msgid "Test: requests from %s will arrive here."
+msgstr "Тест: заявки с сайта %s будут приходить сюда."
+
+msgid "Sending…"
+msgstr "Отправляем…"
+
+msgid "Could not send. Please try again a bit later."
+msgstr "Не удалось отправить. Попробуйте ещё раз чуть позже."
+
+msgid "Please fill in this field."
+msgstr "Заполните это поле."
+
+msgid "When you send a request through the contact form, we receive your name, phone number and message. They are stored on this site and sent to us in Telegram, only to contact you. When you send a review, we store your name and text; the review appears on the site only after we approve it."
+msgstr "Когда вы отправляете заявку через форму, мы получаем ваше имя, номер телефона и сообщение. Они хранятся на этом сайте и приходят нам в Telegram только для того, чтобы связаться с вами. Когда вы отправляете отзыв, мы сохраняем ваше имя и текст; отзыв появляется на сайте только после нашего одобрения."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Слишком много попыток. Попробуйте позже."
+
+msgid "The message is too long."
+msgstr "Сообщение слишком длинное."
+
+msgid "The page is out of date. Please reload it and send again."
+msgstr "Страница устарела. Обновите её и отправьте ещё раз."
+
+msgid "Just a second…"
+msgstr "Подождите секунду…"
+
+msgid "The form is overloaded right now. Please contact us another way."
+msgstr "Форма сейчас перегружена. Пожалуйста, свяжитесь с нами другим способом."
+
+msgid "Thank you! Your request has been sent, we will contact you soon."
+msgstr "Спасибо! Заявка отправлена, мы свяжемся с вами в ближайшее время."
+
+msgid "Requests"
+msgstr "Заявки"
+
+msgid "Request"
+msgstr "Заявка"
+
+msgid "Search requests"
+msgstr "Искать заявки"
+
+msgid "No requests yet."
+msgstr "Заявок пока нет."
+
+msgid "Delivered"
+msgstr "Доставлено"
+
+msgid "not delivered"
+msgstr "не доставлено"
+
+msgid "You have already sent several requests. We will contact you soon."
+msgstr "Вы уже отправили несколько заявок. Мы свяжемся с вами в ближайшее время."
+
+msgid "Please enter your name."
+msgstr "Укажите, пожалуйста, ваше имя."
+
+msgid "Please check the phone number."
+msgstr "Проверьте, пожалуйста, номер телефона."
+
+msgid "Please do not include links in the message."
+msgstr "Пожалуйста, без ссылок в сообщении."
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "floating button"
+msgstr "плавающая кнопка"
+
+msgid "New request from the site"
+msgstr "Новая заявка с сайта"
+
+msgid "Request from the site: %s"
+msgstr "Заявка с сайта: %s"
+
+msgid "optional"
+msgstr "необязательно"
+
+msgid "Question or comment"
+msgstr "Вопрос или комментарий"
+
+msgid "Send request"
+msgstr "Отправить заявку"
+
+msgid "We will call you back or reply in a messenger. Your number is used only to contact you."
+msgstr "Перезвоним или напишем в мессенджер. Номер используем только для связи с вами."
+
+msgid "Please turn on JavaScript to send the form."
+msgstr "Чтобы отправить форму, включите JavaScript."
+
+msgid "call"
+msgstr "позвонить"
+
+msgid "Or:"
+msgstr "Или:"
+
+msgid "Message us"
+msgstr "Напишите нам"
+
+msgid "Leave your name and phone number, and we will call you back."
+msgstr "Оставьте имя и телефон — мы перезвоним."
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Question"
+msgstr "Вопрос"
+
+msgid "Send"
+msgstr "Отправить"
+
+msgid "Thank you for your review! It will appear on the site after moderation."
+msgstr "Спасибо за отзыв! Он появится на сайте после проверки."
+
+msgid "Reviews"
+msgstr "Отзывы"
+
+msgid "Review"
+msgstr "Отзыв"
+
+msgid "Add review"
+msgstr "Добавить отзыв"
+
+msgid "New review"
+msgstr "Новый отзыв"
+
+msgid "Search reviews"
+msgstr "Искать отзывы"
+
+msgid "No reviews yet."
+msgstr "Отзывов пока нет."
+
+msgid "Trash is empty."
+msgstr "Корзина пуста."
+
+msgid "Author name"
+msgstr "Имя автора"
+
+msgid "How to publish"
+msgstr "Как опубликовать"
+
+msgid "A review from the form arrives as \"Pending\" and is not shown on the site."
+msgstr "Отзыв из формы приходит со статусом «На утверждении» и на сайте не показывается."
+
+msgid "Check the text (you may fix typos), then press \"Publish\"."
+msgstr "Проверьте текст (опечатки можно исправить), затем нажмите «Опубликовать»."
+
+msgid "Spam: \"Move to Trash\"."
+msgstr "Спам — «Удалить» (в корзину)."
+
+msgid "Choice"
+msgstr "Выбор"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "On the site"
+msgstr "На сайте"
+
+msgid "published"
+msgstr "опубликован"
+
+msgid "waiting for moderation"
+msgstr "ждёт проверки"
+
+msgid "You have already sent a review. Thank you!"
+msgstr "Вы уже отправили отзыв. Спасибо!"
+
+msgid "Please write at least a few sentences."
+msgstr "Напишите, пожалуйста, хотя бы несколько предложений."
+
+msgid "Please agree to the publication of your review."
+msgstr "Отметьте согласие на публикацию отзыва."
+
+msgid "Please do not include links in the review."
+msgstr "Пожалуйста, без ссылок в отзыве."
+
+msgid "Could not save the review. Please try again later."
+msgstr "Не удалось сохранить отзыв. Попробуйте позже."
+
+msgid "New review on the site, waiting for moderation"
+msgstr "Новый отзыв на сайте — ждёт проверки"
+
+msgid "Publish or delete:"
+msgstr "Опубликовать или удалить:"
+
+msgid "Your name"
+msgstr "Ваше имя"
+
+msgid "Your review"
+msgstr "Ваш отзыв"
+
+msgid "I agree that my review will appear on the site with my name"
+msgstr "Согласен(на), что отзыв с моим именем появится на сайте"
+
+msgid "Send review"
+msgstr "Отправить отзыв"
+
+msgid "The review will appear on the site after moderation."
+msgstr "Отзыв появится на сайте после проверки."
+
+msgid "The form on the site is being flooded with requests. It is paused for an hour; visitors are asked to contact you another way."
+msgstr "Форму на сайте засыпают заявками. Приём приостановлен на час, посетителей просят связаться другим способом."

@@ -1,0 +1,444 @@
+/*
+ * Quiet Forms for Telegram. Colours: --qft-accent and --qft-accent-text (Settings → Quiet Forms);
+ * themes can also set --qft-ink, --qft-muted, --qft-line, --qft-radius and --qft-font.
+ */
+:root {
+	--qft-ink: currentColor;
+	--qft-muted: #6b6a63;
+	--qft-line: #d9d7cf;
+	--qft-radius: 14px;
+	--qft-ring: color-mix(in srgb, var(--qft-accent, #2271b1) 45%, transparent);
+}
+
+.qft-form {
+	display: grid;
+	gap: 16px;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 640px;
+	margin: 0 auto;
+	text-align: left;
+	font-family: var(--qft-font, inherit);
+}
+
+.qft-form p {
+	margin: 0 !important;
+}
+
+.qft-form__row {
+	display: grid;
+	gap: 16px;
+}
+
+@media (min-width: 560px) {
+	.qft-form__row:has(> :nth-child(2)) {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.qft-form__field {
+	display: grid;
+	gap: 6px;
+}
+
+.qft-form label {
+	color: var(--qft-ink);
+	font-size: 0.9375rem;
+	font-weight: 600;
+}
+
+.qft-form label span {
+	margin-left: 4px;
+	color: var(--qft-muted);
+	font-size: 0.8125rem;
+	font-weight: 400;
+}
+
+.qft-form input,
+.qft-form textarea,
+.qft-form select {
+	width: 100%;
+	box-sizing: border-box;
+	padding: 13px 16px;
+	border: 1px solid var(--qft-line);
+	border-radius: var(--qft-radius);
+	background-color: #fff;
+	color: #1e1e1e;
+	font: inherit;
+	font-size: 1rem;
+	line-height: 1.4;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.qft-form textarea {
+	min-height: 96px;
+	resize: vertical;
+}
+
+.qft-form select {
+	padding-right: 44px;
+	background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%23111' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right 14px center / 18px no-repeat;
+	appearance: none;
+}
+
+.qft-form input:focus,
+.qft-form textarea:focus,
+.qft-form select:focus {
+	outline: none;
+	border-color: #1e1e1e;
+	box-shadow: 0 0 0 3px var(--qft-ring);
+}
+
+.qft-form [aria-invalid="true"] {
+	border-color: #c0392b;
+	box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.15);
+}
+
+.qft-form__check {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+}
+
+.qft-form .qft-form__check input {
+	flex: none;
+	width: 20px;
+	height: 20px;
+	margin: 1px 0 0;
+	padding: 0;
+	accent-color: var(--qft-accent, #2271b1);
+}
+
+.qft-form .qft-form__check label {
+	font-weight: 400;
+	line-height: 1.45;
+}
+
+.qft-form .qft-form__check input[aria-invalid="true"] {
+	outline: 2px solid #c0392b;
+	outline-offset: 2px;
+}
+
+/* Honeypot: off screen for people, still in the markup for bots. */
+.qft-form .qft-form__hp {
+	position: absolute !important;
+	left: -9999px !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.qft-form__foot {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 18px;
+	margin-top: 4px;
+}
+
+.qft-form .qft-form__submit {
+	padding: 15px 28px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--qft-accent, #2271b1);
+	color: var(--qft-accent-text, #fff);
+	font: inherit;
+	font-size: 1rem;
+	font-weight: 700;
+	cursor: pointer;
+	transition: filter 0.2s;
+}
+
+.qft-form .qft-form__submit:is(:hover, :focus-visible) {
+	filter: brightness(0.9);
+}
+
+.qft-form .qft-form__submit:focus-visible {
+	outline: 3px solid var(--qft-ring);
+	outline-offset: 2px;
+}
+
+.qft-form .qft-form__submit:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+.qft-form__note {
+	flex: 1 1 220px;
+	color: var(--qft-muted);
+	font-size: 0.8125rem;
+	line-height: 1.5;
+}
+
+.qft-form__status:empty {
+	display: none;
+}
+
+.qft-form__status {
+	padding: 12px 16px;
+	border-radius: var(--qft-radius);
+	background: #f3f2ec;
+	color: #1e1e1e;
+	font-size: 0.9375rem;
+}
+
+.qft-form__status.is-ok {
+	background: #e7f5e1;
+	color: #1d4d14;
+	font-weight: 600;
+}
+
+.qft-form__status.is-error {
+	background: #fbeceb;
+	color: #8e2a20;
+}
+
+/* ---------- Floating "Message us" button ---------- */
+.qft-fab {
+	position: fixed;
+	right: max(20px, env(safe-area-inset-right, 0px));
+	bottom: max(20px, env(safe-area-inset-bottom, 0px));
+	z-index: 900;
+	font-family: var(--qft-font, inherit);
+}
+
+.qft-fab__button {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 14px 22px 14px 18px;
+	border: 0;
+	border-radius: 999px;
+	background: var(--qft-accent, #2271b1);
+	color: var(--qft-accent-text, #fff);
+	font: inherit;
+	font-size: 1rem;
+	font-weight: 700;
+	box-shadow: 0 14px 30px -12px rgba(17, 17, 17, 0.45), 0 0 0 1px rgba(17, 17, 17, 0.06);
+	cursor: pointer;
+	transition: transform 0.2s, filter 0.2s;
+}
+
+.qft-fab__button svg {
+	width: 24px;
+	height: 24px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linejoin: round;
+}
+
+.qft-fab__button:is(:hover, :focus-visible) {
+	filter: brightness(0.9);
+	transform: translateY(-2px);
+}
+
+.qft-fab__button:focus-visible {
+	outline: 3px solid var(--qft-ring);
+	outline-offset: 3px;
+}
+
+.qft-fab__panel {
+	position: absolute;
+	right: 0;
+	bottom: calc(100% + 14px);
+	width: min(380px, calc(100vw - 40px));
+	max-height: calc(100vh - 120px);
+	overflow-y: auto;
+	box-sizing: border-box;
+	padding: 22px 22px 18px;
+	border: 1px solid #e7e5de;
+	border-radius: 20px;
+	background: #fff;
+	color: #1e1e1e;
+	box-shadow: 0 30px 60px -24px rgba(17, 17, 17, 0.45);
+	animation: qft-fab-in 0.18s ease-out;
+}
+
+.qft-fab__panel[hidden] {
+	display: none;
+}
+
+@keyframes qft-fab-in {
+	from { opacity: 0; transform: translateY(8px); }
+	to { opacity: 1; transform: none; }
+}
+
+.qft-fab__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.qft-fab .qft-fab__title {
+	margin: 0;
+	font-size: 1.25rem;
+	font-weight: 800;
+	letter-spacing: -0.01em;
+}
+
+.qft-fab__close {
+	display: grid;
+	place-items: center;
+	width: 36px;
+	height: 36px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #f3f2ec;
+	color: #1e1e1e;
+	cursor: pointer;
+}
+
+.qft-fab__close svg {
+	width: 18px;
+	height: 18px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2.2;
+	stroke-linecap: round;
+}
+
+.qft-fab__close:is(:hover, :focus-visible) {
+	background: #e7e5de;
+}
+
+.qft-fab .qft-fab__lead {
+	margin: 8px 0 16px;
+	color: var(--qft-muted);
+	font-size: 0.9375rem;
+	line-height: 1.5;
+}
+
+.qft-fab .qft-form {
+	gap: 12px;
+	max-width: none;
+	--qft-ink: #1e1e1e;
+}
+
+.qft-fab .qft-form input,
+.qft-fab .qft-form textarea {
+	padding: 11px 14px;
+}
+
+.qft-fab .qft-form textarea {
+	min-height: 64px;
+}
+
+.qft-fab .qft-form__submit {
+	width: 100%;
+	margin-top: 4px;
+}
+
+.qft-fab .qft-fab__alt {
+	margin: 14px 0 0;
+	color: var(--qft-muted);
+	font-size: 0.875rem;
+	text-align: center;
+}
+
+.qft-fab__alt a {
+	color: #1e1e1e;
+	font-weight: 600;
+	text-decoration: underline;
+	text-decoration-color: var(--qft-accent, #2271b1);
+	text-decoration-thickness: 2px;
+	text-underline-offset: 3px;
+}
+
+/* Phone: a round button, the panel opens as a sheet from the bottom. */
+@media (max-width: 600px) {
+	.qft-fab {
+		right: 16px;
+		bottom: max(16px, env(safe-area-inset-bottom, 0px));
+	}
+
+	.qft-fab__button {
+		width: 58px;
+		height: 58px;
+		padding: 0;
+		justify-content: center;
+	}
+
+	.qft-fab__label {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+
+	.qft-fab__panel {
+		position: fixed;
+		right: 8px;
+		bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 70px);
+		left: 8px;
+		width: auto;
+		max-height: calc(100vh - 110px);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.qft-fab__panel { animation: none; }
+	.qft-fab__button { transition: none; }
+}
+
+/* Hidden while a block theme's mobile menu is open (core navigation marks <html> with has-modal-open). */
+html.has-modal-open .qft-fab {
+	display: none;
+}
+
+@media print {
+	.qft-fab { display: none; }
+}
+
+/* ---------- Approved reviews [quiet_reviews] ---------- */
+.qft-reviews {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+	gap: 20px;
+}
+
+.qft-review {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	margin: 0;
+	padding: 24px;
+	border: 1px solid #e7e5de;
+	border-radius: 20px;
+	background: #fff;
+	color: #1e1e1e;
+}
+
+.qft-review__text {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 1rem;
+	line-height: 1.6;
+}
+
+.qft-review__text p {
+	margin: 0 0 0.75em;
+}
+
+.qft-review__text p:last-child {
+	margin-bottom: 0;
+}
+
+.qft-review__author {
+	display: grid;
+	gap: 2px;
+	margin-top: auto;
+	padding-top: 14px;
+	border-top: 1px solid #e7e5de;
+	font-size: 0.9375rem;
+}
+
+.qft-review__author span {
+	color: var(--qft-muted);
+	font-size: 0.875rem;
+}
